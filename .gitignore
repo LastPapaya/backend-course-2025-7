@@ -1,0 +1,33 @@
+# Node modules
+node_modules/
+
+# Environment files (secret)
+.env
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Cache
+cache/
+*.cache
+.tmp/
+
+# Docker ignore
+docker/*.log
+docker-compose.override.yml
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor configs
+.idea/
+.vscode/
+*.swp
+
+# Postgres data (Docker volume)
+db_data/
+pgdata/
